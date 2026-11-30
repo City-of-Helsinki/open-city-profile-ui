@@ -293,14 +293,12 @@
   },
   "userGuide": "Helsinki-profiilin ohje",
   "mfa": {
-    "title": "Kaksivaiheinen tunnistautuminen",
+    "title": "Todennussovellus käyttöön kaksivaiheisessa tunnistautumisessa",
+    "statusLabelTextDisabled": "Turvallisempi vaihtoehto",
+    "statusLabelTextEnabled": "Otettu käyttöön",
+    "descriptionDisabled": "Helsinki-profiilissa on automaattisesti käytössä sähköpostilla tehtävä tunnistautumisen varmistaminen. Voit myös halutessasi ottaa käyttöön erillisellä todennussovelluksella tapahtuvan tunnistautumisen.",
+    "descriptionEnabled": "Todennussovellus on käytössä kaksivaiheista tunnistautumista varten.",
     "enable": "Ota käyttöön",
-    "disable": "Poista käytöstä",
-    "dateEnabled": "Otettu käyttöön",
-    "disabled": "Ei käytössä",
-    "enableSuccess": "Käyttöönotto onnistui.",
-    "enableFailed": "Käyttöönotto epäonnistui. Yritä uudelleen.",
-    "disableSuccess": "Käytöstä poisto onnistui.",
-    "disableFailed": "Käytöstä poisto epäonnistui. Yritä uudelleen."
+    "disable": "Poista käytöstä"
   }
 }

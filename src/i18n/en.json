@@ -293,14 +293,12 @@
   },
   "userGuide": "Helsinki profile guide",
   "mfa": {
-    "title": "Two-step authentication",
+    "title": "Enable an authenticator app for two-step authentication",
+    "statusLabelTextDisabled": "A more secure option",
+    "statusLabelTextEnabled": "Enabled",
+    "descriptionDisabled": "Helsinki profile automatically confirms authentication by email. If you wish, you can also enable authentication with a separate authenticator app.",
+    "descriptionEnabled": "An authenticator app is enabled for two-step authentication.",
     "enable": "Enable",
-    "disable": "Disable",
-    "dateEnabled": "Enabled",
-    "disabled": "Not enabled",
-    "enableSuccess": "",
-    "enableFailed": "",
-    "disableSuccess": "",
-    "disableFailed": ""
+    "disable": "Disable"
   }
 }

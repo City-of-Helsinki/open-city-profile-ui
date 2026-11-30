@@ -106,8 +106,11 @@ exports[`<AuthenticationProviderInformation />  > renders correctly according to
                   />
                 </svg>
               </span>
-              mfa.disabled
+              mfa.statusLabelTextDisabled
             </span>
+            <p>
+              mfa.descriptionDisabled
+            </p>
           </div>
         </div>
         <div
@@ -216,10 +219,13 @@ exports[`<AuthenticationProviderInformation />  > renders correctly according to
                   />
                 </svg>
               </span>
-              mfa.dateEnabled
+              mfa.statusLabelTextEnabled
                
               01.1.2023
             </span>
+            <p>
+              mfa.descriptionEnabled
+            </p>
           </div>
         </div>
         <div
@@ -348,8 +354,11 @@ exports[`<AuthenticationProviderInformation />  > renders correctly according to
                   />
                 </svg>
               </span>
-              mfa.disabled
+              mfa.statusLabelTextDisabled
             </span>
+            <p>
+              mfa.descriptionDisabled
+            </p>
           </div>
         </div>
         <div
