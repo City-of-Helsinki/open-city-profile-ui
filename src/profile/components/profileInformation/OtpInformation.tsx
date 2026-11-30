@@ -97,14 +97,21 @@ function OtpInformation({
 
             {!MFALoginMethod && (
               <StatusLabel iconStart={<IconAlertCircle />}>
-                {t('mfa.disabled')}
+                {t('mfa.statusLabelTextDisabled')}
               </StatusLabel>
             )}
             {MFALoginMethod && (
               <StatusLabel type="success" iconStart={<IconCheckCircle />}>
-                {t('mfa.dateEnabled')} {formatDate(MFALoginMethod.createdAt)}
+                {t('mfa.statusLabelTextEnabled')}{' '}
+                {formatDate(MFALoginMethod.createdAt)}
               </StatusLabel>
             )}
+
+            <p>
+              {MFALoginMethod
+                ? t('mfa.descriptionEnabled')
+                : t('mfa.descriptionDisabled')}
+            </p>
           </div>
         </div>
         <div className={commonFormStyles['edit-buttons']}>

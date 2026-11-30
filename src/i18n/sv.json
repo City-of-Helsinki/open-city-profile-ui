@@ -293,14 +293,12 @@
   },
   "userGuide": "Helsingforsprofilens hjälp",
   "mfa": {
-    "title": "Tvåstegsautentisering",
+    "title": "Aktivera autentiseringsapp för tvåstegsautentisering",
+    "statusLabelTextDisabled": "Ett säkrare alternativ",
+    "statusLabelTextEnabled": "Aktiverad",
+    "descriptionDisabled": "Helsingforsprofilen bekräftar automatiskt autentiseringen via e-post. Om du vill kan du också aktivera autentisering med en separat autentiseringsapp.",
+    "descriptionEnabled": "En autentiseringsapp används för tvåstegsautentisering.",
     "enable": "Aktivera",
-    "disable": "Inaktivera",
-    "dateEnabled": "Aktiverades",
-    "disabled": "Inte aktiverad",
-    "enableSuccess": "",
-    "enableFailed": "",
-    "disableSuccess": "",
-    "disableFailed": ""
+    "disable": "Inaktivera"
   }
 }
