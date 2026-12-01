@@ -70,12 +70,6 @@ Note that running built application locally you need to generate also `public/en
 
 Generate static types for GraphQL queries by using the schema from the backend server.
 
-### `pnpm update-translations`
-
-Fetches translation data from our Google Spreadsheet and updates translation files. See `.env` for configuration.
-
-You still need to update tests and add the translation files to the git repository manually.
-
 ### `pnpm update-runtime-env`
 
 Generates variable object used when app is running. Generated object is stored at `public/env-config.js` and available
