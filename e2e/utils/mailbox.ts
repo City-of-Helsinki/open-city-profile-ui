@@ -29,12 +29,14 @@ function changeEmailDomain(email: string, newDomain: string): string {
 export class Mailbox {
   emailAddress: string;
   mailId: string;
+  consumedMailIds: Set<string>;
   sidToken: string;
   validationCode: string;
 
   constructor() {
     this.emailAddress = '';
     this.mailId = '';
+    this.consumedMailIds = new Set();
     this.sidToken = '';
     this.validationCode = '';
   }
@@ -53,9 +55,9 @@ export class Mailbox {
   }
 
   async waitForEmailFromSender() {
-    let emailReceived = false;
+    const deadline = Date.now() + 60_000;
 
-    while (!emailReceived) {
+    while (Date.now() < deadline) {
       const response = await fetch(
         `${EMAIL_API_URL}?f=check_email&seq=0&sid_token=${this.sidToken}`
       );
@@ -65,15 +67,20 @@ export class Mailbox {
       const mailList: CheckEmailResponse = await response.json();
 
       const mailFromSender = mailList.list?.find(
-        m => m.mail_from === 'noreply@hel.fi'
+        m =>
+          m.mail_from === 'noreply@hel.fi' &&
+          !this.consumedMailIds.has(m.mail_id)
       );
 
       if (mailFromSender) {
         this.mailId = mailFromSender.mail_id;
-        emailReceived = true;
+        this.consumedMailIds.add(mailFromSender.mail_id);
+        return;
       }
       await new Promise(resolve => setTimeout(resolve, 2000));
     }
+
+    throw new Error('Timed out waiting for a new email from noreply@hel.fi');
   }
 
   async fetchEmailBody() {
@@ -94,6 +101,20 @@ export class Mailbox {
     if (match) {
       this.validationCode = match[1];
     }
+
     return this.validationCode;
+  }
+
+  async getAccessCode() {
+    const emailBody = await this.fetchEmailBody();
+    const match = emailBody.match(
+      /Pääsykoodisi on:[\s\S]*?<b>([A-Z0-9]{6})<\/b>/i
+    );
+
+    if (!match) {
+      throw new Error('Failed to extract access code from email');
+    }
+
+    return match[1];
   }
 }

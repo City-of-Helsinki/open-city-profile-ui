@@ -27,7 +27,7 @@ test.beforeAll(async ({ browser }) => {
 });
 
 test('1 - No connected accounts', async ({ page }) => {
-  await loginToProfileWithEmail(page, mailbox.emailAddress);
+  await loginToProfileWithEmail(page, mailbox);
   const valuesThatShouldBeInJson = ['profile-ui', mailbox.emailAddress];
   await checkDownloadedJson(page, valuesThatShouldBeInJson);
   await clickServiceConnectionsLink(page);
@@ -87,7 +87,7 @@ test.skip('2 - Connect profile to Linked Events', async ({ page }) => {
 
 test('3 - Delete profile', async ({ page }) => {
   await acceptCookies(page);
-  await loginToProfileWithEmail(page, mailbox.emailAddress);
+  await loginToProfileWithEmail(page, mailbox);
   await page.locator('#delete-profile-button').click();
   await expect(
     page.getByText('Haluatko varmasti poistaa kaikki tietosi')
