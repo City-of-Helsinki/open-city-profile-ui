@@ -78,7 +78,7 @@ as `window._env_` object.
 Generation uses values from either
 [environment variables or files](https://vitejs.dev/guide/env-and-mode.html).
 
-At the production deployment same generation is done with [`env.sh`](scripts/env.sh).
+For production deployments, the NGINX runtime image provides its own `env.sh` for runtime environment injection.
 
 ### `pnpm update-country-codes`
 
