@@ -37,12 +37,20 @@ export const clickServiceConnectionsLink = async (page: Page) => {
     .click();
 };
 
-export const loginToProfileWithEmail = async (page: Page, email: string) => {
+export const loginToProfileWithEmail = async (
+  page: Page,
+  mailbox: Mailbox
+) => {
   await page.goto(PROFILE_URL);
   await clickProfileLoginButton(page);
-  await page.getByLabel('Sähköposti').fill(email);
+  await page.getByLabel('Sähköposti').fill(mailbox.emailAddress);
   await page.getByLabel('Salasana', { exact: true }).fill(USER_PASSWORD);
   await clickKeycloakLoginButton(page);
+  await mailbox.waitForEmailFromSender();
+  await page
+    .getByLabel('Pääsykoodisi', { exact: true })
+    .fill(await mailbox.getAccessCode());
+  await page.getByLabel('Pääsykoodisi', { exact: true }).press('Enter');
   await expect(page.getByLabel(PROFILE_NAME)).toBeVisible();
   await expect(
     page.getByTestId('profile-information-explanation')
