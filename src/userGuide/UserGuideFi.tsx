@@ -38,6 +38,8 @@ import image2fa02 from './assets/02-2fa-kayttoonotto-keycloak-fi.jpg';
 import image2fa03 from './assets/03-2fa-kirjautuminen-fi.jpg';
 import image2fa04 from './assets/04-2fa-kaytostapoisto-fi.jpg';
 import image2fa05 from './assets/05-2fa-kaytostapoisto-varmistus-fi.jpg';
+import imageEmailMfa01 from './assets/13-paasykoodiviesti-fi.png';
+import imageEmailMfa02 from './assets/14-paasykoodi-fi.png';
 import FocusableH1 from '../common/focusableH1/FocusableH1';
 
 const tableOfContents = [
@@ -92,9 +94,10 @@ function UserGuideFi(): ReactElement {
       </p>
       <p>
         Helsinki-profiilin voit luoda käyttäen Suomi.fi-tunnistautumista tai
-        sähköpostia ja salasanaa. Helsingin kaupungin digitaalisiin palveluihin
-        voi myös kirjautua Google- tai Yle-tunnuksilla, jotka poistuvat käytöstä
-        vuoden 2024 aikana.
+        sähköpostia ja salasana -yhdistelmää. Jälkimmäisessä vaihtoehdossa
+        hyödynnetään sähköpostiosoitetta myös kaksivaiheiseen tunnistautumiseen.
+        Voit myös ottaa Helsinki-profiilissa käyttöön vahvemman kaksivaiheisen
+        tunnistautumisen.
       </p>
       <UserGuideAccordion
         language={lang}
@@ -285,7 +288,9 @@ function UserGuideFi(): ReactElement {
         <p>
           Nyt sinulle on luotu Helsinki-profiili. Palveluihin tunnistautumiseen
           tarvitsemasi Helsinki-tunnus on tämä
-          sähköpostiosoite-salasana-yhdistelmä.
+          sähköpostiosoite-salasana-yhdistelmä sekä sähköpostiin tuleva
+          kertakäyttöinen pääsykoodi tai todennussovelluksen luoma
+          kertakäyttöinen koodi.
         </p>
 
         <UserGuideImage
@@ -294,6 +299,43 @@ function UserGuideFi(): ReactElement {
             salasana. Sinun pitää myös antaa suostumus tietojesi käyttöön, jotta Helsinki-profiili voidaan luoda.`}
         />
       </UserGuideAccordion>
+
+      <UserGuideAccordion
+        language={lang}
+        id="_Sahkopostiin_perustuva_kaksivaiheinen_tunnistautuminen"
+        heading="Sähköpostiin perustuva kaksivaiheinen tunnistautuminen"
+      >
+        <p>
+          Sähköposti ja salasana -yhdistelmä ei yksinään ole riittävä
+          tunnistautumistapa. Tämän takia jokaisen kirjautumisen yhteydessä
+          vahvistetaan vielä käytetty sähköpostiosoite.
+        </p>
+
+        <UserGuideImage
+          src={imageEmailMfa01}
+          alt="Sähköpostiosoitteen vahvistamiseksi jokaisella tunnistautumiskerralla saat sähköpostiviestin, jossa on 6-merkkinen pääsykoodi."
+        />
+
+        <UserGuideImage
+          src={imageEmailMfa02}
+          alt="Sähköpostiin tullut pääsykoodi kirjataan sille varattuun kenttään."
+        />
+
+        <p>
+          Sähköpostin vahvistamiseksi saat antamaasi sähköpostiosoitteeseen
+          pääsykoodin, joka tulee syöttää ruudulla näkyvään kenttään. Jos viesti
+          ei tule sähköpostiisi lähes välittömästi, tarkista
+          roskaposti-kansiosi.
+        </p>
+        <p>
+          <b>
+            Älä sulje Helsinki-profiilin selainikkunaa, kun haet
+            vahvistusviestin sähköpostistasi. Muuten järjestelmä olettaa sinun
+            keskeyttäneen tunnistautumisprosessin.
+          </b>
+        </p>
+      </UserGuideAccordion>
+
       <UserGuideAccordion
         language={lang}
         id="_Tunnistautumistapojen_yhdistäminen"
@@ -322,20 +364,27 @@ function UserGuideFi(): ReactElement {
       <UserGuideAccordion
         language={lang}
         id="_Kaksivaiheinen_tunnistautuminen"
-        heading="Kaksivaiheinen tunnistautuminen"
+        heading="Todennussovellukseen perustuva kaksivaiheinen tunnistautuminen"
       >
         <p>
-          Kaksivaiheinen tunnistautuminen lisää tilisi turvallisuutta. Kun otat
-          sen käyttöön, Helsinki-profiili kirjautumisen yhteydessä tarvitaan
-          salasanan lisäksi myös erillinen kertakäyttöinen koodi, jonka saat
+          Kevyessä tunnistautumisessa eli sähköposti+salasana-yhdistelmässä on
+          automaattisesti käytössä sähköpostiviestiin pohjautuva kaksivaiheinen
+          tunnistautuminen. Helsinki-profiilissa voit ottaa käyttöön vahvemman
+          kaksivaiheisen tunnistautumisen, joka perustuu todennussovelluksen
+          käyttöön. Tällöin kirjautumisen yhteydessä tarvitaan salasanan lisäksi
+          myös erillinen kertakäyttöinen koodi, jonka saat
           todennussovelluksesta.
         </p>
 
-        <h4>Kaksivaiheisen tunnistautumisen käyttöönotto</h4>
+        <h4>
+          Todennussovellukseen perustuva kaksivaiheisen tunnistautumisen
+          käyttöönotto
+        </h4>
 
         <p>
-          Voit ottaa kaksivaiheisen tunnistautumisen käyttöön Helsinki-profiilin
-          Omat tiedot-sivulla <i>Kirjautuminen ja tunnistautuminen</i>-osiossa.
+          Profiilisi Omat tiedot-sivulla voit{' '}
+          <i>Kirjautuminen ja tunnistautuminen</i>-osiossa ottaa kaksivaiheisen
+          tunnistautumisen käyttöön.
         </p>
 
         <UserGuideImage
@@ -379,12 +428,16 @@ function UserGuideFi(): ReactElement {
           ja näet sen aktivoituna Omat tiedot-sivulla.
         </p>
 
-        <h4>Kirjautuminen kaksivaiheisen tunnistautumisen kanssa</h4>
+        <h4>
+          Kirjautuminen todennussovellukseen perustuvan kaksivaiheisen
+          tunnistautumisen kanssa
+        </h4>
 
         <p>
-          Jos tililläsi on kaksivaiheinen tunnistus käytössä kirjautuessasi
-          sähköpostilla, järjestelmä kysyy sinulta kertakäyttöistä koodia, jonka
-          aiemmin määritelty todennusovelluksesi generoi.
+          Jos tililläsi on todennussovellukseen pohjautuva tunnistus käytössä
+          kirjautuessasi sähköpostilla, järjestelmä kysyy sinulta
+          kertakäyttöistä koodia, jonka aiemmin määritelty todennusovelluksesi
+          generoi.
         </p>
 
         <UserGuideImage
@@ -413,7 +466,7 @@ function UserGuideFi(): ReactElement {
           -osion ohjeita.
         </p>
 
-        <h4>Kaksivaiheisen tunnistautumisen käytöstä poisto</h4>
+        <h4>Todennussovelluksen poistaminen käytöstä</h4>
 
         <p>
           Voit ottaa kaksivaiheisen tunnistautumisen pois käytöstä Omat
@@ -447,9 +500,14 @@ function UserGuideFi(): ReactElement {
         </p>
         <p>
           Jos sinulla on käytössäsi ns. hybridi-tili, johon on yhdistetty sekä
-          kevyt tunnistautuminen että vahva suomi.fi-tunnistautuminen, voit
+          kevyt tunnistautuminen että vahva Suomi.fi-tunnistautuminen, voit
           poistaa kaksivaiheisen tunnistautumisen myös
-          suomi.fi-tunnistautumalla.
+          Suomi.fi-tunnistautumalla.
+        </p>
+        <p>
+          Kun todennussovellus ei ole enää käytössä, kaksivaiheinen
+          tunnistautuminen tapahtuu sähköpostiin tulevalla kertakäyttöisellä
+          pääsykoodilla.
         </p>
 
         <h4 id="_Todennus_sovellus_ei">
@@ -479,8 +537,10 @@ function UserGuideFi(): ReactElement {
       <h2 id="_Kirjautuminen">Kirjautuminen</h2>
       <p>
         Helsinki-profiililla voit kirjautua Helsingin kaupungin digitaalisiin
-        palveluihin. Voit käyttää kirjautumiseen Suomi.fi-tunnistautumista tai
-        profiilin luomisen yhteydessä annettua sähköpostiosoitetta ja salasanaa.
+        palveluihin. Kirjautumisen voit tehdä käyttämällä
+        Suomi.fi-tunnistautumista tai profiilin luomisen yhteydessä antamasi
+        sähköpostiosoitteen ja salasanan sekä vahvistamalla sähköpostiosoitteesi
+        sähköpostiviestin pääsykoodilla tai todennussovelluksen koodilla.
       </p>
       <UserGuideAccordion
         language={lang}
@@ -533,7 +593,7 @@ function UserGuideFi(): ReactElement {
       <UserGuideAccordion
         language={lang}
         id="_Salasanan_vaihto"
-        heading="Salasanan vaihto"
+        heading="Salasanan vaihto ja salasanakentän käyttöohje"
       >
         <p>
           Voit vaihtaa salasanasi uuteen milloin tahansa Omat tiedot-sivulta
@@ -549,7 +609,9 @@ function UserGuideFi(): ReactElement {
           Jos tililläsi on käytössä kaksivaiheinen tunnistus, salasanaa
           vaihtaessasi tarvitset kertakäyttöisen koodin todennussovelluksestasi.
           Apua kaksivaiheisen tunnistuksen ongelmiin löydät tämän ohjeen osiosta{' '}
-          <i>“Kaksivaiheinen tunnistautuminen.”</i>
+          <i>
+            “Todennussovellukseen perustuva kaksivaiheinen tunnistautuminen.”
+          </i>
         </p>
 
         <UserGuideImage

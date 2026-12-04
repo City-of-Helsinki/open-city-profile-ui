@@ -38,6 +38,8 @@ import image2fa02 from './assets/02-2fa-kayttoonotto-keycloak-sv.jpg';
 import image2fa03 from './assets/03-2fa-kirjautuminen-sv.jpg';
 import image2fa04 from './assets/04-2fa-kaytostapoisto-sv.jpg';
 import image2fa05 from './assets/05-2fa-kaytostapoisto-varmistus-sv.jpg';
+import imageEmailMfa01 from './assets/13-paasykoodiviesti-sv.png';
+import imageEmailMfa02 from './assets/14-paasykoodi-sv.png';
 import FocusableH1 from '../common/focusableH1/FocusableH1';
 
 const tableOfContents = [
@@ -97,10 +99,10 @@ function UserGuideSv(): ReactElement {
         <a href="https://profiili.hel.fi">https://profiili.hel.fi</a>.
       </p>
       <p>
-        Du kan skapa en Helsingforsprofilen med din Suomi.fi-identifikation
-        eller med din e-post och ditt lösenord. Du kan också logga in i
-        Helsingfors stads digitala tjänster med Google eller Yle Konto, som tas
-        ur bruk 2024.
+        Du kan skapa en Helsingforsprofil med din Suomi.fi-identifikation eller
+        med din e-post och ditt lösenord. Vid det senare alternativet används
+        e-postadressen även för tvåstegsautentisering. Du kan också aktivera en
+        starkare tvåstegsautentisering i din Helsingforsprofil.
       </p>
       <UserGuideAccordion
         language={lang}
@@ -319,7 +321,8 @@ function UserGuideSv(): ReactElement {
         <p>
           Nu har du Helsingforsprofilen. Det Helsingfors-ID du behöver för att
           autentisera dig till tjänsterna är denna kombination av e-postadress
-          och lösenord.
+          och lösenord samt en engångskod som skickas till e-postadressen eller
+          en engångskod som genereras av en autentiseringsapp.
         </p>
 
         <UserGuideImage
@@ -328,6 +331,43 @@ function UserGuideSv(): ReactElement {
             också ge ditt samtycke till att dina uppgifter används för att skapa Helsingforsprofilen.`}
         />
       </UserGuideAccordion>
+
+      <UserGuideAccordion
+        language={lang}
+        id="_E_postbaserad_tvastegsautentisering"
+        heading="E-postbaserad tvåstegsautentisering"
+      >
+        <p>
+          Kombinationen av e-postadress och lösenord räcker inte som
+          autentiseringsmetod i sig. Därför bekräftas den använda e-postadressen
+          vid varje inloggning.
+        </p>
+
+        <UserGuideImage
+          src={imageEmailMfa01}
+          alt="För att bekräfta din e-postadress får du vid varje inloggning ett e-postmeddelande med en 6-tecknig åtkomstkod."
+        />
+
+        <UserGuideImage
+          src={imageEmailMfa02}
+          alt="Inloggningskoden som skickats till e-postadressen anges i det avsedda fältet."
+        />
+
+        <p>
+          För att bekräfta din e-postadress kommer du att få en bekräftelsekod
+          till den e-postadress du angett, som du ska ange i fältet som visas på
+          skärmen. Om meddelandet inte kommer till din inkorg nästan omedelbart,
+          kontrollera din skräppostmapp.
+        </p>
+        <p>
+          <b>
+            Stäng inte webbläsarfönstret i din Helsingforsprofil när du hämtar
+            bekräftelsemeddelandet från din e-post. I annat fall kommer systemet
+            att anta att du har avbrutit autentiseringsprocessen.
+          </b>
+        </p>
+      </UserGuideAccordion>
+
       <UserGuideAccordion
         language={lang}
         id="_Kombinera_identifieringsmetoder"
@@ -358,16 +398,22 @@ function UserGuideSv(): ReactElement {
       <UserGuideAccordion
         language={lang}
         id="_Kaksivaiheinen_tunnistautuminen"
-        heading="Tvåfaktorsautentisering"
+        heading="Tvåstegsautentisering baserad på en verifieringsapp"
       >
         <p>
-          Tvåfaktorsautentisering ökar säkerheten för ditt konto. När du
-          aktiverar den krävs förutom ett lösenord en separat engångskod för att
-          logga in på din Helsingforsprofil, som du hämtar från
+          Kombinationen e-postadress+lösenord innebär automatiskt
+          tvåstegsautentisering baserad på ett e-postmeddelande. I
+          Helsingforsprofilen kan du aktivera en starkare form av
+          tvåstegsautentisering som bygger på användning av en
+          autentiseringsapp. I det fallet krävs vid inloggning, förutom
+          lösenordet, även en separat engångskod som du får från
           autentiseringsappen.
         </p>
 
-        <h4>Så här aktiverar du tvåfaktorsautentisering</h4>
+        <h4>
+          Så här aktiverar du tvåfaktorsautentisering baserad på en
+          verifieringsapp
+        </h4>
 
         <p>
           På sidan Mina uppgifter i din profil kan du aktivera
@@ -416,11 +462,13 @@ function UserGuideSv(): ReactElement {
           och du ser att den är aktiverad på sidan Mina uppgifter.
         </p>
 
-        <h4>Logga in med tvåfaktorsautentisering</h4>
+        <h4>
+          Logga in med tvåfaktorsautentisering baserad på en verifieringsapp
+        </h4>
 
         <p>
-          Om ditt konto har tvåfaktorsautentisering aktiverad, när du loggar in
-          via e-post, kommer du att uppmanas av systemet att ange en engångskod,
+          Om ditt konto har tvåfaktorsautentisering aktiverad när du loggar in
+          via e-post kommer du att uppmanas av systemet att ange en engångskod
           som genereras av din tidigare definierade autentiseringsapplikation.
         </p>
 
@@ -449,7 +497,7 @@ function UserGuideSv(): ReactElement {
           </a>
         </p>
 
-        <h4>Inaktivera tvåfaktorsautentisering</h4>
+        <h4>Inaktivera verifieringsappen</h4>
 
         <p>
           Du kan inaktivera tvåfaktorsautentisering på sidan Mina uppgifter.
@@ -482,8 +530,13 @@ function UserGuideSv(): ReactElement {
         </p>
         <p>
           Om du har ett så kallat hybridkonto med både lätt autentisering och
-          stark suomi.fi-autentisering, kan du också inaktivera
-          tvåfaktorsautentisering med suomi.fi-autentisering.
+          stark Suomi.fi-autentisering, kan du också inaktivera
+          tvåfaktorsautentisering med Suomi.fi-autentisering.
+        </p>
+        <p>
+          När autentiseringsappen inte längre används sker
+          tvåfaktorsautentiseringen med hjälp av en engångskod som skickas till
+          e-postadressen.
         </p>
 
         <h4 id="_Todennus_sovellus_ei">
@@ -519,7 +572,8 @@ function UserGuideSv(): ReactElement {
         Med din Helsingforsprofil kan du logga in på alla Helsingfors stads
         digitala tjänster. Du kan logga in med Suomi.fi-inloggningen eller med
         den e-postadress och det lösenord som du angav när du skapade din
-        profil.
+        profil, och sedan bekräfta din e-postadress med en åtkomstkod från ett
+        e-postmeddelande eller en kod från en autentiseringsapp.
       </p>
       <UserGuideAccordion
         language={lang}
@@ -576,7 +630,7 @@ function UserGuideSv(): ReactElement {
       <UserGuideAccordion
         language={lang}
         id="_Salasanan_vaihto"
-        heading="Uppdatera lösenord"
+        heading="Uppdatera lösenord och guide till lösenordsfältet"
       >
         <p>
           Du kan när som helst ändra ditt lösenord till ett nytt från avsnittet
@@ -589,10 +643,11 @@ function UserGuideSv(): ReactElement {
         />
 
         <p>
-          Om ditt konto har tvåfaktorsautentisering, behöver du en engångskod
+          Om ditt konto har tvåfaktorsautentisering behöver du en engångskod
           från din autentiseringsapplikation för att ändra ditt lösenord. För
           hjälp med problem med tvåfaktorsautentisering, se avsnittet{' '}
-          <i>“Tvåfaktorsautentisering”</i> i den här guiden.
+          <i>“Tvåstegsautentisering baserad på en verifieringsapp”</i> i den här
+          guiden.
         </p>
 
         <UserGuideImage
