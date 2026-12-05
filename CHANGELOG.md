@@ -3,6 +3,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
+## [1.34.4](https://github.com/City-of-Helsinki/open-city-profile-ui/compare/open-city-profile-ui-v1.34.3...open-city-profile-ui-v1.34.4) (2026-12-05)
+
+
+### Dependencies
+
+* Bump react-router from 8.3.0 to 8.5.1 ([9520e14](https://github.com/City-of-Helsinki/open-city-profile-ui/commit/9520e1435cc6d95d05acf93a9ea9170658941cf2))
+
 ## [1.34.3](https://github.com/City-of-Helsinki/open-city-profile-ui/compare/open-city-profile-ui-v1.34.2...open-city-profile-ui-v1.34.3) (2026-11-26)
 
 
