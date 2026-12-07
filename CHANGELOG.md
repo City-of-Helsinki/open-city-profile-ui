@@ -3,6 +3,19 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
+## [1.35.0](https://github.com/City-of-Helsinki/open-city-profile-ui/compare/open-city-profile-ui-v1.34.3...open-city-profile-ui-v1.35.0) (2026-12-07)
+
+
+### Features
+
+* Update user guides ([ecca054](https://github.com/City-of-Helsinki/open-city-profile-ui/commit/ecca0549921418f2ef028f65f27a571f5b7c7180))
+
+
+### Dependencies
+
+* Bump dompurify from 3.4.17 to 3.5.0 ([#591](https://github.com/City-of-Helsinki/open-city-profile-ui/issues/591)) ([1d0cb1c](https://github.com/City-of-Helsinki/open-city-profile-ui/commit/1d0cb1cc617143c67e2156ff451fa89b28a44931))
+* Bump react-router from 8.3.0 to 8.5.1 ([9520e14](https://github.com/City-of-Helsinki/open-city-profile-ui/commit/9520e1435cc6d95d05acf93a9ea9170658941cf2))
+
 ## [1.34.3](https://github.com/City-of-Helsinki/open-city-profile-ui/compare/open-city-profile-ui-v1.34.2...open-city-profile-ui-v1.34.3) (2026-11-26)
 
 
