@@ -259,6 +259,11 @@ exports[`User guide > renders UserGuide component in English 1`] = `
                     </nav>
                   </div>
                 </div>
+                <p
+                  class="translation-notice"
+                >
+                  This translation was generated using artificial intelligence.
+                </p>
                 <h2
                   id="_Create_a_Helsinki_profile"
                 >
@@ -2299,6 +2304,11 @@ exports[`User guide > renders UserGuide component in English 1`] = `
                     </button>
                   </div>
                 </div>
+                <p
+                  class="translation-notice"
+                >
+                  This translation was generated using artificial intelligence.
+                </p>
               </div>
             </div>
           </div>
@@ -2886,6 +2896,11 @@ exports[`User guide > renders UserGuide component in English 1`] = `
                   </nav>
                 </div>
               </div>
+              <p
+                class="translation-notice"
+              >
+                This translation was generated using artificial intelligence.
+              </p>
               <h2
                 id="_Create_a_Helsinki_profile"
               >
@@ -4926,6 +4941,11 @@ exports[`User guide > renders UserGuide component in English 1`] = `
                   </button>
                 </div>
               </div>
+              <p
+                class="translation-notice"
+              >
+                This translation was generated using artificial intelligence.
+              </p>
             </div>
           </div>
         </div>
@@ -10715,6 +10735,11 @@ exports[`User guide > renders UserGuide component in Swedish 1`] = `
                     </nav>
                   </div>
                 </div>
+                <p
+                  class="translation-notice"
+                >
+                  Denna översättning har skapats med hjälp av artificiell intelligens.
+                </p>
                 <h2
                   id="_Create_a_Helsinki_profile"
                 >
@@ -12690,6 +12715,11 @@ exports[`User guide > renders UserGuide component in Swedish 1`] = `
                     </button>
                   </div>
                 </div>
+                <p
+                  class="translation-notice"
+                >
+                  Denna översättning har skapats med hjälp av artificiell intelligens.
+                </p>
               </div>
             </div>
           </div>
@@ -13275,6 +13305,11 @@ exports[`User guide > renders UserGuide component in Swedish 1`] = `
                   </nav>
                 </div>
               </div>
+              <p
+                class="translation-notice"
+              >
+                Denna översättning har skapats med hjälp av artificiell intelligens.
+              </p>
               <h2
                 id="_Create_a_Helsinki_profile"
               >
@@ -15250,6 +15285,11 @@ exports[`User guide > renders UserGuide component in Swedish 1`] = `
                   </button>
                 </div>
               </div>
+              <p
+                class="translation-notice"
+              >
+                Denna översättning har skapats med hjälp av artificiell intelligens.
+              </p>
             </div>
           </div>
         </div>
