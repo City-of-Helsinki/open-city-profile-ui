@@ -48,9 +48,9 @@ export const loginToProfileWithEmail = async (
   await clickKeycloakLoginButton(page);
   await mailbox.waitForEmailFromSender();
   await page
-    .getByLabel('Pääsykoodisi', { exact: true })
+    .getByLabel('Kertakäyttökoodi')
     .fill(await mailbox.getAccessCode());
-  await page.getByLabel('Pääsykoodisi', { exact: true }).press('Enter');
+  await page.getByLabel('Kertakäyttökoodi').press('Enter');
   await expect(page.getByLabel(PROFILE_NAME)).toBeVisible();
   await expect(
     page.getByTestId('profile-information-explanation')
