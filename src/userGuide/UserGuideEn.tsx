@@ -41,6 +41,7 @@ import image2fa05 from './assets/05-2fa-kaytostapoisto-varmistus-en.jpg';
 import imageEmailMfa01 from './assets/13-paasykoodiviesti-en.png';
 import imageEmailMfa02 from './assets/14-paasykoodi-en.png';
 import FocusableH1 from '../common/focusableH1/FocusableH1';
+import UserGuideTranslationNotice from './UserGuideTranslationNotice';
 
 const tableOfContents = [
   { title: 'Create a Helsinki profile', href: '#_Create_a_Helsinki_profile' },
@@ -78,6 +79,8 @@ function UserGuideEn(): ReactElement {
       </Link>
 
       <TableOfContents items={tableOfContents} heading="On this site" />
+
+      <UserGuideTranslationNotice language={lang} />
 
       <h2 id="_Create_a_Helsinki_profile">Create a Helsinki profile</h2>
       <p>
@@ -888,6 +891,8 @@ function UserGuideEn(): ReactElement {
             to prevent accidental deletion of the data.`}
         />
       </UserGuideAccordion>
+
+      <UserGuideTranslationNotice language={lang} />
     </Fragment>
   );
 }

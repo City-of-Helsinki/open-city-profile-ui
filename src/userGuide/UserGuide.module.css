@@ -24,6 +24,11 @@
   font-size: 18px;
 }
 
+.inner-content p.translation-notice {
+  font-style: italic;
+  margin: var(--spacing-layout-xs) 0;
+}
+
 @media (max-width: 768px) {
   .inner-content {
     padding: 0;

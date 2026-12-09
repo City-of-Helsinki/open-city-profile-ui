@@ -41,6 +41,7 @@ import image2fa05 from './assets/05-2fa-kaytostapoisto-varmistus-sv.jpg';
 import imageEmailMfa01 from './assets/13-paasykoodiviesti-sv.png';
 import imageEmailMfa02 from './assets/14-paasykoodi-sv.png';
 import FocusableH1 from '../common/focusableH1/FocusableH1';
+import UserGuideTranslationNotice from './UserGuideTranslationNotice';
 
 const tableOfContents = [
   {
@@ -86,6 +87,8 @@ function UserGuideSv(): ReactElement {
       </Link>
 
       <TableOfContents items={tableOfContents} heading="På den här sidan" />
+
+      <UserGuideTranslationNotice language={lang} />
 
       <h2 id="_Create_a_Helsinki_profile">Skapa en Helsingforsprofilen</h2>
       <p>
@@ -892,6 +895,8 @@ function UserGuideSv(): ReactElement {
           alt={`Ett bekräftelsemeddelande visas också i ett popup-fönster för att förhindra oavsiktlig radering av data.`}
         />
       </UserGuideAccordion>
+
+      <UserGuideTranslationNotice language={lang} />
     </Fragment>
   );
 }
