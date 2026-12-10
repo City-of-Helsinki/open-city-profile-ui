@@ -3,6 +3,18 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
+## [1.36.0](https://github.com/City-of-Helsinki/open-city-profile-ui/compare/open-city-profile-ui-v1.35.0...open-city-profile-ui-v1.36.0) (2026-12-10)
+
+
+### Features
+
+* Add ai translations info to guides ([#594](https://github.com/City-of-Helsinki/open-city-profile-ui/issues/594)) ([ff2a033](https://github.com/City-of-Helsinki/open-city-profile-ui/commit/ff2a033b3a9c82d0707be8a0be9acf1b0f761e9e))
+
+
+### Bug Fixes
+
+* E2e login test looks for wrong input label ([#596](https://github.com/City-of-Helsinki/open-city-profile-ui/issues/596)) ([ab71e77](https://github.com/City-of-Helsinki/open-city-profile-ui/commit/ab71e776dd5c06d06c094823d7504effcbf2523d))
+
 ## [1.35.0](https://github.com/City-of-Helsinki/open-city-profile-ui/compare/open-city-profile-ui-v1.34.3...open-city-profile-ui-v1.35.0) (2026-12-07)
 
 
