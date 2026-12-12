@@ -3,6 +3,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
+## [1.36.1](https://github.com/City-of-Helsinki/open-city-profile-ui/compare/open-city-profile-ui-v1.36.0...open-city-profile-ui-v1.36.1) (2026-12-12)
+
+
+### Dependencies
+
+* Bump cross-spawn from 7.0.6 to 7.1.2 ([fb7cb55](https://github.com/City-of-Helsinki/open-city-profile-ui/commit/fb7cb55f84821e49d5cd95a1eb8841b7e94915e4))
+* Bump ws from 8.21.0 to 8.23.1 ([b226c1e](https://github.com/City-of-Helsinki/open-city-profile-ui/commit/b226c1ed1e86652591982b12c5be73929d44d039))
+
 ## [1.36.0](https://github.com/City-of-Helsinki/open-city-profile-ui/compare/open-city-profile-ui-v1.35.0...open-city-profile-ui-v1.36.0) (2026-12-10)
 
 
